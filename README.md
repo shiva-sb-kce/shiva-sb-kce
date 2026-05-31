@@ -119,7 +119,7 @@ class ShivajiSB:
 ## 💼 Experience & Activities
 
 <details>
-<summary>🎓 <strong>KCE (Kongu College of Engineering)</strong> — B.Tech AI & Data Science | 2023 – Present | Erode, Tamil Nadu</summary>
+<summary>🎓 <strong>KCE (Karpagam College of Engineering)</strong> — B.Tech AI & Data Science | Coimbatore , Tamil Nadu</summary>
 
 > ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
@@ -132,6 +132,7 @@ class ShivajiSB:
 
 <details>
 <summary>📜 <strong>Udemy</strong> — Python DSA Bootcamp | Certified</summary>
+<summary>📜 <strong>Udemy</strong> — Mongo DB | Certified</summary>
 
 > ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
@@ -189,7 +190,7 @@ class ShivajiSB:
 
 | Degree | Institution | Year | Score |
 |:------:|:-----------:|:----:|:-----:|
-| B.Tech — Artificial Intelligence & Data Science | Kongu College of Engineering (KCE), Erode | 2023 – 2027 (Ongoing) | 2nd Year |
+| B.Tech — Artificial Intelligence & Data Science | Karpagam College of Engineering (KCE), Coimbatore | 2024 – 2028 (Ongoing) | 8.2 CGPA |
 
 </div>
 
