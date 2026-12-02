@@ -98,4 +98,4 @@ Dart      ███░░░░░░░░░░░░░░░░░  15%
   <!---->
 </div>
 
-<p align="center"><sub>Shivaji · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Shivaji · Mail ID : <a href="">sbshivaji2007@gmail.com</a> · Linked in <a href="https://www.linkedin.com/in/shivajisb/">Shivaji_S_B</a></sub></p>
