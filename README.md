@@ -17,11 +17,22 @@
   <img src="https://streak-stats.demolab.com/?user=shiva-sb-kce&theme=nightowl&hide_border=true&cache_seconds=86400" alt="shiva-sb-kce's GitHub Streak" width="49%" />
 </p>
 
+### 💻 Language Stack
+```text
+Python    █████████████████░░░  85%
+Java      ██████░░░░░░░░░░░░░░  30%
+SQL       █████░░░░░░░░░░░░░░░  25%
+HTML/CSS  ████░░░░░░░░░░░░░░░░  20%
+Dart      ███░░░░░░░░░░░░░░░░░  15%
+```
+
+### 🏆 Achievements
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=shiva-sb-kce&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shiva-sb-kce&theme=darkhub&no-frame=true&row=1&column=7" alt="Shivaji's GitHub Trophies" />
+  <img src="https://img.shields.io/badge/CGPA-8.01%20%2F%2010-gold?style=for-the-badge&logo=googlescholar&logoColor=white" alt="CGPA" />
+  <img src="https://img.shields.io/badge/Projects-4%20Built-blueviolet?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+  <img src="https://img.shields.io/badge/Certifications-6-success?style=for-the-badge&logo=udemy&logoColor=white" alt="Certifications" />
+  <img src="https://img.shields.io/badge/College%20Grand%20Expo-Showcased-orange?style=for-the-badge&logo=opencv&logoColor=white" alt="Grand Expo" />
+  <img src="https://img.shields.io/github/followers/shiva-sb-kce?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers" />
 </p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=shiva-sb-kce&theme=github-dark&mode=dark" alt="shiva-sb-kce's Activity Graph" />
